@@ -181,7 +181,7 @@
             font-size: 0.85rem;
         }
 
-        /* ========== ⭐ الشاشة 1: الباسورد - تحسين كامل ========== */
+        /* ========== الشاشة 1: الباسورد ========== */
         .password-screen {
             gap: 24px;
             justify-content: center;
@@ -190,7 +190,6 @@
             padding-top: 10px;
         }
 
-        /* تحسين الحلقات المدارية */
         .orbital-rings {
             position: relative;
             width: 150px;
@@ -314,7 +313,6 @@
             letter-spacing: 1px;
         }
 
-        /* ⭐ حقل الإدخال المحسن */
         .password-input-wrap {
             position: relative;
             width: 100%;
@@ -393,7 +391,6 @@
             right: 8%;
         }
 
-        /* ⭐ زر الفتح المحسن */
         .unlock-btn {
             width: 100%;
             max-width: 300px;
@@ -1194,7 +1191,6 @@
             .music-thumb{width:50px;height:50px;}
         }
 
-        /* ⭐ تحسينات للكيبورد على الموبايل */
         @media (max-width: 500px) {
             .password-screen {
                 min-height: 75dvh;
@@ -1217,7 +1213,7 @@
 
     <div class="app-container" id="appContainer">
 
-        <!-- ⭐ الشاشة 1: الباسورد - محسنة -->
+        <!-- الشاشة 1: الباسورد -->
         <div class="screen password-screen active" id="screenPassword">
             <div class="orbital-rings">
                 <div class="orbital-ring ring-1"><span class="orbit-dot dot-1"></span></div>
@@ -1261,7 +1257,7 @@
                 <div class="occasion-badge">🎂 عيد ميلاد سعيد</div>
 
                 <div class="music-card-mini">
-                    <img class="music-thumb" src="Amr.png" alt="عمرو دياب" loading="lazy" onerror="this.style.background='linear-gradient(135deg, #2c1f3d, #1a1028)';">
+                    <img class="music-thumb" src="https://i.ibb.co/LDLjLSK0/Amr.png" alt="عمرو دياب" loading="lazy" onerror="this.style.background='linear-gradient(135deg, #2c1f3d, #1a1028)';">
                     <div class="music-info">
                         <p class="song-title" id="songTitleDisplay">🎵 جارٍ تحميل الأغنية...</p>
                         <p class="artist" id="songArtistDisplay">Music.mp3</p>
@@ -1391,12 +1387,10 @@
             particlesContainer.appendChild(p);
         }
 
-        // ⭐ تحسين إظهار/إخفاء كلمة السر مع أنيميشن
         passwordToggle.addEventListener('click', (e) => {
             e.preventDefault();
             const isPassword = passwordInput.type === 'password';
             
-            // أنيميشن الأيقونة
             const icon = passwordToggle.querySelector('i');
             icon.style.transform = 'scale(0)';
             setTimeout(() => {
@@ -1405,7 +1399,6 @@
                 icon.style.transform = 'scale(1)';
             }, 150);
             
-            // إضافة أنيميشن للحقل
             passwordInput.style.transition = 'all 0.3s ease';
             passwordInput.style.borderColor = 'var(--gold)';
             passwordInput.style.boxShadow = '0 0 25px rgba(212,168,83,0.4)';
@@ -1415,7 +1408,6 @@
             }, 300);
         });
 
-        // ⭐ تحسين التركيز على الحقل
         passwordInput.addEventListener('focus', () => {
             document.querySelector('.password-screen').style.transform = 'translateY(-10px)';
             document.querySelector('.password-screen').style.transition = 'transform 0.4s cubic-bezier(0.4, 0, 0.2, 1)';
@@ -1559,7 +1551,6 @@
             startTyping();
         }
 
-        // ⭐⭐⭐ كود تشغيل الأغنية من الكود القديم ⭐⭐⭐
         function playMusicImmediately() {
             bgMusic.currentTime = 0;
             const playPromise = bgMusic.play();
@@ -1671,33 +1662,33 @@
             showTransition(() => switchScreen('inner'));
         });
 
-        // ==================== 25 صورة PNG ====================
+        // ==================== 25 صورة PNG من imgbb ====================
         const galleryData = [
-            { src: 'M1.png', main: '💖 ذكرى جميلة', sub: 'أول مرة شفت فيها عيونك' },
-            { src: 'M2.png', main: '🌸 لحظة لا تُنسى', sub: 'ضحكتك اللي بتخليني أعيش' },
-            { src: 'M3.png', main: '✨ ضحكتك الجميلة', sub: 'نورتي حياتي بوجودك' },
-            { src: 'M4.png', main: '🎀 أيام حلوة', sub: 'كل يوم معاكِ عيد' },
-            { src: 'M5.png', main: '💝 من القلب', sub: 'حُبك ساكن جوايا' },
-            { src: 'M6.png', main: '🌟 نجمة حياتي', sub: 'منورة سمايا بحُبك' },
-            { src: 'M7.png', main: '🦋 فراشة جميلة', sub: 'رقيقة وناعمة زي الفراشة' },
-            { src: 'M8.png', main: '🎵 على أنغام الحب', sub: 'كل نغمة بتفكرني بيكِ' },
-            { src: 'M9.png', main: '💎 غالية عليّ', sub: 'أغلى من أي كنز في الدنيا' },
-            { src: 'M10.png', main: '🌹 وردة عمري', sub: 'أنتِ الوردة اللي عمرها ما بتذبل' },
-            { src: 'M11.png', main: '🎈 فرحة العيد', sub: 'العيد الحقيقي هو وجودك' },
-            { src: 'M12.png', main: '💫 حلم جميل', sub: 'حلمي الوحيد إني أفضّل معاكِ' },
-            { src: 'M13.png', main: '🎁 هدية القدر', sub: 'أنتِ أجمل هدية من ربنا' },
-            { src: 'M14.png', main: '👑 أميرة قلبي', sub: 'متوجة على عرش الفؤاد' },
-            { src: 'M15.png', main: '❤️ أجمل ذكرى', sub: 'ذكرى عمرها ما هتتشال من بالي' },
-            { src: 'M16.png', main: '🌙 قمر الليالي', sub: 'منورة ليالي حياتي' },
-            { src: 'M17.png', main: '☀️ شمس الصباح', sub: 'بداية كل يوم حلو معاكِ' },
-            { src: 'M18.png', main: '🌈 قوس قزح', sub: 'ألوان حياتي بوجودك' },
-            { src: 'M19.png', main: '🍫 أحلى من الشوكولاتة', sub: 'حلاوتك مش طبيعية' },
-            { src: 'M20.png', main: '🎭 أجمل الأدوار', sub: 'بطلة أجمل قصة حب' },
-            { src: 'M21.png', main: '📸 لقطة العمر', sub: 'صورة متنسيش أبداً' },
-            { src: 'M22.png', main: '🔑 مفتاح القلب', sub: 'فاتحة قلبي بحُبك' },
-            { src: 'M23.png', main: '🧩 قطعة الأحجية', sub: 'مكملة الصورة الناقصة' },
-            { src: 'M24.png', main: '🕯️ شمعة منورة', sub: 'منورة حياتي بنورك' },
-            { src: 'M25.png', main: '💝 خلاصة الحب', sub: 'أنتِ أجمل ما في الكون' },
+            { src: 'https://i.ibb.co/Y7DsR67k/M1.png', main: '💖 ذكرى جميلة', sub: 'أول مرة شفت فيها عيونك' },
+            { src: 'https://i.ibb.co/gFdYmCLS/M2.png', main: '🌸 لحظة لا تُنسى', sub: 'ضحكتك اللي بتخليني أعيش' },
+            { src: 'https://i.ibb.co/VY24KVnX/M3.png', main: '✨ ضحكتك الجميلة', sub: 'نورتي حياتي بوجودك' },
+            { src: 'https://i.ibb.co/7dzb00K4/M4.png', main: '🎀 أيام حلوة', sub: 'كل يوم معاكِ عيد' },
+            { src: 'https://i.ibb.co/spb8FrbT/M5.png', main: '💝 من القلب', sub: 'حُبك ساكن جوايا' },
+            { src: 'https://i.ibb.co/Nd3Lms2z/M6.png', main: '🌟 نجمة حياتي', sub: 'منورة سمايا بحُبك' },
+            { src: 'https://i.ibb.co/RGm4007J/M7.png', main: '🦋 فراشة جميلة', sub: 'رقيقة وناعمة زي الفراشة' },
+            { src: 'https://i.ibb.co/ksLRDKZ1/M8.png', main: '🎵 على أنغام الحب', sub: 'كل نغمة بتفكرني بيكِ' },
+            { src: 'https://i.ibb.co/XxK5FcV0/M9.png', main: '💎 غالية عليّ', sub: 'أغلى من أي كنز في الدنيا' },
+            { src: 'https://i.ibb.co/JR1XS5rK/M10.png', main: '🌹 وردة عمري', sub: 'أنتِ الوردة اللي عمرها ما بتذبل' },
+            { src: 'https://i.ibb.co/yngzjR0t/M11.png', main: '🎈 فرحة العيد', sub: 'العيد الحقيقي هو وجودك' },
+            { src: 'https://i.ibb.co/bZG3nLB/M12.png', main: '💫 حلم جميل', sub: 'حلمي الوحيد إني أفضّل معاكِ' },
+            { src: 'https://i.ibb.co/sdcWZL0V/M13.png', main: '🎁 هدية القدر', sub: 'أنتِ أجمل هدية من ربنا' },
+            { src: 'https://i.ibb.co/TfCXKCz/M14.png', main: '👑 أميرة قلبي', sub: 'متوجة على عرش الفؤاد' },
+            { src: 'https://i.ibb.co/Pv7XTw8G/M15.png', main: '❤️ أجمل ذكرى', sub: 'ذكرى عمرها ما هتتشال من بالي' },
+            { src: 'https://i.ibb.co/PZcsYDZ3/M16.png', main: '🌙 قمر الليالي', sub: 'منورة ليالي حياتي' },
+            { src: 'https://i.ibb.co/nNR2W70N/M17.png', main: '☀️ شمس الصباح', sub: 'بداية كل يوم حلو معاكِ' },
+            { src: 'https://i.ibb.co/0pRYRLjy/M18.png', main: '🌈 قوس قزح', sub: 'ألوان حياتي بوجودك' },
+            { src: 'https://i.ibb.co/S4XfQXBp/M19.png', main: '🍫 أحلى من الشوكولاتة', sub: 'حلاوتك مش طبيعية' },
+            { src: 'https://i.ibb.co/Y5nL67x/M20.png', main: '🎭 أجمل الأدوار', sub: 'بطلة أجمل قصة حب' },
+            { src: 'https://i.ibb.co/YTJR9xKD/M21.png', main: '📸 لقطة العمر', sub: 'صورة متنسيش أبداً' },
+            { src: 'https://i.ibb.co/CpNcvdPb/M22.png', main: '🔑 مفتاح القلب', sub: 'فاتحة قلبي بحُبك' },
+            { src: 'https://i.ibb.co/ksKz0DDB/M23.png', main: '🧩 قطعة الأحجية', sub: 'مكملة الصورة الناقصة' },
+            { src: 'https://i.ibb.co/HDDggBhS/M24.png', main: '🕯️ شمعة منورة', sub: 'منورة حياتي بنورك' },
+            { src: 'https://i.ibb.co/q2JCySp/M25.png', main: '💝 خلاصة الحب', sub: 'أنتِ أجمل ما في الكون' },
         ];
 
         function buildGallery() {
@@ -1760,8 +1751,8 @@
 
         console.log('🎁 موقع عيد ميلاد Ereney Nan جاهز | كل عام وأنتِ بخير');
         console.log('🎵 الأغنية: Music.mp3');
-        console.log('📸 صورة عمرو دياب: Amr.png');
-        console.log('🖼️ الصور: M1.png إلى M25.png');
+        console.log('📸 صورة عمرو دياب: Amr.png (imgbb)');
+        console.log('🖼️ الصور: M1.png إلى M25.png (imgbb)');
         console.log('💬 الماسنجر: m.me/' + MESSENGER_USERNAME);
     </script>
 </body>
